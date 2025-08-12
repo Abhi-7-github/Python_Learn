@@ -6,7 +6,7 @@ for i in ["pdf","png"]:
         os.mkdir(i)
         print("Downloading........",i)
 
-url="https://images.hindustantimes.com/img/2022/07/06/550x309/dhoni-2016-getty_1654515327472_1657137509048.jpg"
+    ="https://images.hindustantimes.com/img/2022/07/06/550x309/dhoni-2016-getty_1654515327472_1657137509048.jpg"
 
 req=requests.get(url)
 with open("./png/img.png","wb") as file:
